@@ -1,0 +1,118 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.market {
+  padding: 30px;
+}
+.market-h1 {
+  font-family: "Poppins";
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: white;
+}
+.market-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+.market-card {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+.card {
+  width: 390px;
+  height: 520px;
+  border-radius: 32px;
+  background-color: #1c1c1c;
+  padding: 32px 0px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  -webkit-border-radius: 32px;
+  -moz-border-radius: 32px;
+  -ms-border-radius: 32px;
+  -o-border-radius: 32px;
+}
+.card-p {
+  font-family: Poppins;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: white;
+}
+.p-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  padding: 0px 24px;
+  color: #ffffff;
+}
+.p-group p {
+  width: auto;
+  height: auto;
+  padding: 0px 8px;
+  font-family: Poppins;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 1px;
+}
+.p-group p:nth-child(1) {
+  border-left: 3px solid #ea3943;
+  border-radius: 3px;
+  height: auto;
+  -webkit-border-radius: 3px;
+  -moz-border-radius: 3px;
+  -ms-border-radius: 3px;
+  -o-border-radius: 3px;
+  -webkit-border-radius: 3px;
+}
+.p-group p:nth-child(2) {
+  border-left: 3px solid #ea8c00;
+  border-radius: 3px;
+  height: auto;
+  -webkit-border-radius: 3px;
+  -moz-border-radius: 3px;
+  -ms-border-radius: 3px;
+  -o-border-radius: 3px;
+}
+.p-group p:nth-child(3) {
+  border-left: 3px solid #F3D42F;
+  border-radius: 3px;
+  height: auto;
+  -webkit-border-radius: 3px;
+  -moz-border-radius: 3px;
+  -ms-border-radius: 3px;
+  -o-border-radius: 3px;
+}
+.p-group p:nth-child(4) {
+  border-left: 3px solid #93D900;
+  border-radius: 3px;
+  height: auto;
+  -webkit-border-radius: 3px;
+  -moz-border-radius: 3px;
+  -ms-border-radius: 3px;
+  -o-border-radius: 3px;
+}
+.p-group p:nth-child(5) {
+  border-left: 3px solid #16C784;
+  border-radius: 3px;
+  height: auto;
+  -webkit-border-radius: 3px;
+  -moz-border-radius: 3px;
+  -ms-border-radius: 3px;
+  -o-border-radius: 3px;
+}
