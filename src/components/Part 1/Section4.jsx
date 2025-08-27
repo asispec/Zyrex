@@ -8,8 +8,9 @@ function Section4({ commentRef }) {
   useEffect(() => {
     AOS.init({
       duration: 1000,
-      delay: 500,
-      once: true,
+      delay: 700,
+      once: false,
+      mirror: true,
     });
   }, []);
   return (
