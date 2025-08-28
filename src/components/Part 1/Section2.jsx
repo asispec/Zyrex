@@ -11,7 +11,7 @@ function Section2({ supportRef }) {
   useEffect(() => {
     AOS.init({
       duration: 1000,
-      delay: 700,
+      delay: 1000,
       once: false,
       mirror: true,
     });

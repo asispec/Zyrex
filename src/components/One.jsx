@@ -147,7 +147,7 @@ function One() {
             <img src={img24} alt="" />
             <img src={img25} alt="" />
             <img src={img26} alt="" />
-            <Link className="button" to={"Dashboard"}>
+            <Link className="button" to={"/Dashboard"}>
               <img src={img27} alt="" />
             </Link>
           </div>

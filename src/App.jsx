@@ -14,11 +14,11 @@ function App() {
       <div className="big2">
         <One/>
         <Routes>
-          <Route path="Market" element={<Market/>}/>
-          <Route path="Spot" element={<Spot/>}/>
-          <Route path="Support" element={<Support/>}/>
-          <Route path="Blog" element={<Blog/>}/>
-          <Route path="Dashboard" element={<Dashboard/>}/>
+          <Route path="/Market" element={<Market/>}/>
+          <Route path="/Spot" element={<Spot/>}/>
+          <Route path="/Support" element={<Support/>}/>
+          <Route path="/Blog" element={<Blog/>}/>
+          <Route path="/Dashboard" element={<Dashboard/>}/>
         </Routes>
       </div>
     </div>
